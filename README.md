@@ -10,6 +10,10 @@
 
 ### [Long Read WGS - sample inventory](http://192.168.106.136:5001/)
 
+### GAIA 3.7.3 - for GRCh38/hg38 (TEST ONLY! release date TBA) [What's New](./another-page_3.7.3.html)?
+
+[LAB PRODUCTION - Genomics Annotation Interpretation Analysis pipeline (GAIA 3.7.3)](http://192.168.106.151:5885/)
+
 ### GAIA 3.7.2 - for GRCh38/hg38 (release date 20261030) [What's New](./another-page_3.7.2.html)?
 
 [LAB PRODUCTION - Genomics Annotation Interpretation Analysis pipeline (GAIA 3.7.2)](http://192.168.106.151:5884/)
