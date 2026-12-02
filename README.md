@@ -12,7 +12,7 @@
 
 <h3><font color="red"><span style="color: red !important;">GAIA 3.7.3 - for GRCh38/hg38 (TEST ONLY! release date TBA) <a href="./another-page_3.7.3.html" style="color: red !important;"><font color="red">What's New</font></a>?</span></font></h3>
 
-<p><a href="http://192.168.106" style="color: red !important;"><font color="red">LAB PRODUCTION - Genomics Annotation Interpretation Analysis pipeline (GAIA 3.7.3)</font></a></p>
+<p><a href="http://192.168.106.151:5884/" style="color: red !important;"><font color="red">LAB PRODUCTION - Genomics Annotation Interpretation Analysis pipeline (GAIA 3.7.3)</font></a></p>
 
 ### GAIA 3.7.2 - for GRCh38/hg38 (release date 20261030) [What's New](./another-page_3.7.2.html)?
 
