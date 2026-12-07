@@ -69,6 +69,8 @@ For databases:
 | PTW_26_0316A | 3.7.1 only | 4.3.6001_noML for exome, 4.3.6001 for panel | V2 | |
 | PTW_26_0316B_02 | 3.7.0 only | 4.3.6001_noML for exome, 4.3.6001 for panel | V1 | |
 | … | 3.7.1 only | 4.3.6001_noML for exome, 4.3.6001 for panel | V2 | |
+| PTW_26_1012A | 3.7.1 only | 4.3.6001_noML for exome, 4.3.6001 for panel | V2 | |
+| PTW_26_1019A | 3.7.2 only | 4.3.6001_noML for exome, 4.3.6001_noML for panel | V2 | |
 
 ### POWH BaseSpaces WorkGroup
 
